@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+:root { --trans: background-color 200ms, color 200ms; }
+html { transition: var(--trans); }
